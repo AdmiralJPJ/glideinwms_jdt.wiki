@@ -6,6 +6,6 @@ Welcome to the glideinwms_jdt wiki! This wiki is dedicated to explaining how to 
 # Code Setup:
 ## Disclaimer:
 If you're not developing code from a repository like I was, you don't need to set up your factory to run off a repository and can directly replace the files in the location they're used by the factory, those being:
-`/usr/lib/python3.9/site-packages/glideinwms
-/var/lib/gwms-factory/creation
+`/usr/lib/python3.9/site-packages/glideinwms |
+/var/lib/gwms-factory/creation |
 /var/lib/gwms-factory/web-base`
