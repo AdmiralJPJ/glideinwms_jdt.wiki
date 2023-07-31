@@ -9,3 +9,6 @@ If you're not developing code from a repository like I was, you don't need to se
 `/usr/lib/python3.9/site-packages/glideinwms |
 /var/lib/gwms-factory/creation |
 /var/lib/gwms-factory/web-base`
+
+## FactoryDevelopment Setup
+To set up the repository as I did to actively make changes to the factory and this repository off of the VM, I suggest using the `link-git.sh` script that should come with the 
