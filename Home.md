@@ -3,6 +3,22 @@ Welcome to the glideinwms_jdt wiki! This wiki is dedicated to explaining how to 
 # Prerequisites: 
 **A Linux machine running the GlideinWMS factory, frontend, and CE containers from [this wiki setup page from the master](https://github.com/glideinWMS/glideinwms/wiki/Windows-Setup)** and a Jaegar collector endpoint (thrift format recommended).
 
+# Helpful Commands I've learned along the way
+To enter into the separate containers from the vm once they're setup: `podman exec -it [insert workspace].fnal.gov /bin/bash` (factory-workspace, frontend-workspace, ce-workspace)
+
+To check if the frontend sci token has expired (on the frontend container): `httokendecode -H /var/lib/gwms-frontend/.condor/tokens.d/frontend-workspace.fnal.gov.scitoken`
+
+To update sci token (on the frontend container): `htgettoken --minsecs=7000 -i fermilab -v -a htvaultprod.fnal.gov -o /var/lib/gwms-frontend/.condor/tokens.d/frontend-workspace.fnal.gov.scitoken; chown -R frontend:frontend /var/lib/gwms-frontend/.condor/tokens.d`
+
+To submit a job from the testuser on the frontend: `condor_submit [submitFileName]`
+
+To see current jobs running (looks different on each container): `condor_q`
+
+Check condor connections: `condor_status -any -wide`
+
+
+
+
 # Code Setup:
 ## Disclaimer:
 If you're not developing code from a repository like I was, you don't need to set up your factory to run off a repository and can directly replace the files in the location they're used by the factory, those being:
@@ -61,7 +77,10 @@ Simply save this change and your xml file is ready.
 ## Getting pfeil
 Pfeil is the go script made by Kevin Retzke available on this git page: https://git.sr.ht/~retzkek/pfeil. If you're familiar with go you can work from there, otherwise install go (sudo dnf install go) and run `go install git.sr.ht/~retzkek/pfeil@latest` to have the repo and its script built into a `go` directory in your user's directory. The script we're looking for is the file simply named `pfeil` in bin. Copy this file to the `/usr/bin/pfeil` we specified in the xml file.
 
-##
+## Congrats!
+You should now have a factory generating glideins that will generate traces! Remember to correctly fill in the specific collector endpoint url you're using for both the `glidein_startup.sh` and the Python files, or else you won't be receiving anything.
+
+
 
 
 
