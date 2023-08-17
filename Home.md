@@ -34,9 +34,9 @@ git rebase origin/master \
 git log –oneline \
  \
 To make your factory actually run the code you're changing, you must be sure to shutdown you factory and rebuild it again, with this as an example of how I did it each time: \
-`gwms-factory stop \
+gwms-factory stop \
 gwms-factory upgrade \
 gwms-factory start \
-`
+
 
 
