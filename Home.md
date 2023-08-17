@@ -1,5 +1,7 @@
 Welcome to the glideinwms_jdt wiki! This wiki is dedicated to explaining how to implement tracing in a manner consistent with the changes to the code.
 
+**Note: **The master of this repo is simply meant to be a copy of the the upstream master, the tracing_changes branch has fully functional tracing implemented, and the 
+
 # Prerequisites: 
 **A Linux machine running the GlideinWMS factory, frontend, and CE containers from [this wiki setup page from the master](https://github.com/glideinWMS/glideinwms/wiki/Windows-Setup)** and a Jaegar collector endpoint (thrift format recommended).
 
