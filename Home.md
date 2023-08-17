@@ -12,6 +12,7 @@ If you're not developing code from a repository like I was, you don't need to se
 
 ## FactoryDevelopment Setup
 To set up the repository as I did to actively make changes to the factory and this repository off of the VM, I suggest using the `link-git.sh` script that should come with the set up process already mentioned. The urls in the script can be easily changed to point to different repositories (such as this one) and place files in different directories. These links will make it so that the place where your repository is kept/where you're working will also be the same place the factory pulls files from for each upgrade. Here are some general command chains I ran frequently throughout my development: \
+<br/>
 **Syncing forked repo with upstream remote (can be done via GitHub UI or…)** \
 git remote add upstream ht<span>tps://<span>github.com/_ORIGINAL_OWNER/ORIGINAL_REPOSITORY_.git \
 git fetch upstream \
@@ -47,6 +48,11 @@ We're not looking to edit the factory defaults xml file in the repository, we're
 `<files>` <br/>
 `      <file absfname="/usr/bin/pfeil" executable="False" comment="For glidein tracing" after_entry="True"/>` <br/>
 `</files>` <br/>
+
+Simply save this change and your xml file is ready.
+
+## Getting pfeil
+Pfeil is the go script made by Kevin Retzke available on this git page: https://git.sr.ht/~retzkek/pfeil. If you're familiar with go you can work from there, otherwise install go (sudo dnf install go) and run `go install git.sr.ht/~retzkek/pfeil@latest` to have the repo and its script built into a `go` directory in your user's directory. The script we're looking for is the file simply named `pfeil` in bin. Copy this file to the `/usr/bin/pfeil` we specified in the xml file.
 
 
 
