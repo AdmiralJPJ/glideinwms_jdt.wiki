@@ -13,7 +13,7 @@ If you're not developing code from a repository like I was, you don't need to se
 ## FactoryDevelopment Setup
 To set up the repository as I did to actively make changes to the factory and this repository off of the VM, I suggest using the `link-git.sh` script that should come with the set up process already mentioned. The urls in the script can be easily changed to point to different repositories (such as this one) and place files in different directories. These links will make it so that the place where your repository is kept/where you're working will also be the same place the factory pulls files from for each upgrade. Here are some general command chains I ran frequently throughout my development:
 **Syncing forked repo with upstream remote (can be done via GitHub UI or…)** \
-git remote add upstream https://github.com/_ORIGINAL_OWNER/ORIGINAL_REPOSITORY_.git \
+git remote add upstream ht<span>tps://<span>github.com/_ORIGINAL_OWNER/ORIGINAL_REPOSITORY_.git \
 git fetch upstream \
 git checkout master \
 git rebase upstream/master \
