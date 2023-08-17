@@ -12,24 +12,24 @@ If you're not developing code from a repository like I was, you don't need to se
 
 ## FactoryDevelopment Setup
 To set up the repository as I did to actively make changes to the factory and this repository off of the VM, I suggest using the `link-git.sh` script that should come with the set up process already mentioned. The urls in the script can be easily changed to point to different repositories (such as this one) and place files in different directories. These links will make it so that the place where your repository is kept/where you're working will also be the same place the factory pulls files from for each upgrade. Here are some general command chains I ran frequently throughout my development:
-`Syncing forked repo with upstream remote (can be done via GitHub UI or…)
-git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
-git fetch upstream
-git checkout master
-git rebase upstream/master
-git push origin master
-After the last command above, git will complain that the refs have changed (which is obvious). So use the -f option
-git push -f origin master
-12:24
-Syncing local master with remote master
-git checkout master
-Your branch is behind 'origin/master' by 13 commits, and can be fast-forwarded.
-  (use "git pull" to update your local branch)
-git pull
-git status
-12:24
-Syncing local branch with local master
-git checkout <branch>
-git rebase origin/master
+`**Syncing forked repo with upstream remote (can be done via GitHub UI or…)** |
+git remote add upstream https://github.com/_ORIGINAL_OWNER/ORIGINAL_REPOSITORY_.git |
+git fetch upstream |
+git checkout master |
+git rebase upstream/master |
+git push origin master |
+After the last command above, git will complain that the refs have changed (which is obvious). So use the -f option |
+git push -f origin master |
+|
+**Syncing local master with remote master** |
+git checkout master |
+_Your branch is behind 'origin/master' by 13 commits, and can be fast-forwarded._ |
+  _(use "git pull" to update your local branch)_ |
+git pull |
+git status |
+|
+**Syncing local branch with local master** |
+git checkout **<branch>** |
+git rebase origin/master |
 git log –oneline `
 
