@@ -43,10 +43,10 @@ With your factory pulling from the correct repository of development files (aka 
 # External Changes
 ## XML File
 We're not looking to edit the factory defaults xml file in the repository, we're looking to edit the main `glideinWMS.xml` file, found in this path: `/etc/gwms-factory/glideinWMS.xml`. Once you've opened the file in an editor (vi), add a new file line to the last 'global' files section, aka place it in between the two files tags just before the end of the file as seen here:
-<br\>
-`<files>` <br\>
-`      <file absfname="/usr/bin/pfeil" executable="False" comment="For glidein tracing" after_entry="True"/>` <br\>
-`</files>` <br\>
+<br/>
+`<files>` <br/>
+`      <file absfname="/usr/bin/pfeil" executable="False" comment="For glidein tracing" after_entry="True"/>` <br/>
+`</files>` <br/>
 
 
 
