@@ -34,10 +34,15 @@ git rebase origin/master \
 git log –oneline \
  \
 To make your factory actually run the code you're changing, you must be sure to shutdown you factory and rebuild it again, with this as an example of how I did it each time: \
-`
-gwms-factory stop <br/>
-gwms-factory upgrade <br/>
-gwms-factory start <br/>
-`
+
+gwms-factory stop \
+gwms-factory upgrade \
+gwms-factory start \
+ \ 
+With your factory pulling from the correct repository of development files (aka the ones in this repo) we're ready to make our other changes not housed in the repo.
+# External Changes
+## XML File
+
+
 
 
